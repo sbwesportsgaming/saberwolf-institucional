@@ -22,13 +22,14 @@
     "(prefers-reduced-motion: reduce)"
   );
 
-  const creators = [
+  const profiles = [
     {
       id: "dlucca",
+      isCreator: true,
       name: "-SBW- | D’Lucca",
-      role: "Fundador e creator",
+      role: "Fundador e criador",
       description:
-        "Fundador da -SBW-, creator e responsável por iniciativas de conteúdo e comunidade da SaberWolf Esports.",
+        "Fundador da -SBW-, criador e responsável por iniciativas de conteúdo e comunidade da SaberWolf Esports.",
       avatar: "assets/images/dlucca-sbw.webp",
       href: "creators/creator-dlucca.html",
       tags: ["Fundador", "Conteúdo", "Comunidade"],
@@ -40,7 +41,8 @@
       role: "Atleta profissional",
       description:
         "Atleta profissional de Street Fighter 6 da SaberWolf Esports.",
-      avatar: "assets/home/elitz.webp",
+      avatar: "assets/home/elitz-sbw-recorte.webp",
+      avatarAlt: "EliTz com o uniforme da SaberWolf Esports",
       href: "creators/creator-elitz.html",
       tags: ["Street Fighter 6", "Competição", "SBW"],
       filters: ["sbw", "fgc", "gameplay"]
@@ -59,6 +61,7 @@
     },
     {
       id: "tiger-furious",
+      isCreator: true,
       name: "-SBW- | TigerFurious",
       role: "Criadora de conteúdo",
       description:
@@ -69,6 +72,8 @@
       filters: ["fgc", "gameplay", "community"]
     }
   ];
+
+  const creators = profiles.filter(profile => profile.isCreator);
 
   let page = null;
   let featuredCard = null;
@@ -179,7 +184,7 @@
       >
         <div class="sbw-creator-card__top">
           <img
-            class="sbw-creator-card__avatar"
+            class="sbw-creator-card__avatar${creator.id === "elitz" ? " sbw-portrait-elitz" : ""}"
             src="${escapeHtml(siteUrl(creator.avatar))}"
             alt="${escapeHtml(creator.avatarAlt || creator.name)}"
             loading="lazy"
@@ -214,7 +219,7 @@
       ? filtered.map(renderCreatorCard).join("")
       : `
         <div class="sbw-creators-empty" role="status">
-          Nenhum creator encontrado com os filtros atuais.
+          Nenhum criador encontrado com os filtros atuais.
         </div>
       `;
 
@@ -349,8 +354,8 @@
         const label = unavailable
           ? "Troca automática desativada pela preferência de movimento"
           : paused
-            ? "Retomar troca automática dos creators"
-            : "Pausar troca automática dos creators";
+            ? "Retomar troca automática dos criadores"
+            : "Pausar troca automática dos criadores";
 
         toggle.textContent = paused || unavailable ? "▶" : "Ⅱ";
         toggle.setAttribute("aria-label", label);
@@ -454,6 +459,11 @@
     page.dataset.sbwCreatorsInitialized = "true";
     featuredCard = qs("[data-featured-creator]");
 
+    const team = qs("[data-team-grid]");
+    if (team) {
+      team.innerHTML = profiles.filter(profile => !profile.isCreator).map(renderCreatorCard).join("");
+      qsa("img", team).forEach(bindImageFallback);
+    }
     bindFilters();
     bindFeaturedControls();
     renderFeatured();

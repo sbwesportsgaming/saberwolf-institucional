@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-sbw-theme-page="creators-creators">
 <head>
-  <script src="../js/core/sbw-theme.js?v=20261021-black-1" data-sbw-theme-site="esports"></script>
+  <script src="../js/core/sbw-theme.js?v=20261213-sbw-2" data-sbw-theme-site="esports"></script>
   <meta charset="UTF-8" />
 
   <meta
@@ -9,11 +9,11 @@
     content="width=device-width, initial-scale=1.0, viewport-fit=cover"
   />
 
-  <title>Creators | SaberWolf Esports</title>
+  <title>Criadores e equipe | SaberWolf Esports</title>
 
   <meta
     name="description"
-    content="Conheça atletas, comunicadores e creators da SaberWolf Esports."
+    content="Conheça atletas, comunicadores e criadores da SaberWolf Esports."
   />
 
   <meta name="theme-color" content="#050d14" />
@@ -42,7 +42,7 @@
 
   <meta
     property="og:title"
-    content="Creators | SaberWolf Esports"
+    content="Criadores e equipe | SaberWolf Esports"
   />
 
   <meta
@@ -82,6 +82,11 @@
 
     .sbw-creators-directory-body .sbw-featured-creator__media img {
       display: block;
+    }
+
+    .sbw-creators-directory-body .sbw-creator-card[href$="/creator-elitz.html"] .sbw-creator-card__badge {
+      top: auto;
+      bottom: 12px;
     }
 
     .sbw-creators-directory-body .sbw-creator-card__footer {
@@ -130,7 +135,7 @@
   </noscript>
 
   <script defer src="../js/core/sbw-routes.js"></script>
-  <script defer src="../js/creators/creators-page.js?v=20261126-funcoes-1"></script>
+  <script defer src="../js/creators/creators-page.js?v=20261213-3"></script>
 
   <script defer src="../js/core/sbw-site-compliance.js?v=20261125-web-1"></script>
   <meta name="color-scheme" content="light dark" />
@@ -138,7 +143,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Sora:wght@600;700;800&amp;display=swap" />
-  <link rel="stylesheet" href="../css/core/sbw-site-theme.css?v=20261127-header-1" />
+  <link rel="stylesheet" href="../css/core/sbw-site-theme.css?v=20261213-1" />
   <link rel="stylesheet" href="../css/themes/dark/core/sbw-site-theme.css?v=20261020-theme-1" />
   <script defer src="../js/layout/sbw-site-nav.js?v=20261012-site-1"></script>
   <style data-sbw-theme-inline>
@@ -148,7 +153,7 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
     outline: 2px solid var(--sbw-theme-border)
 }
   </style>
-  <link rel="stylesheet" href="../css/core/sbw-theme.css?v=20261021-black-1" />
+  <link rel="stylesheet" href="../css/core/sbw-theme.css?v=20261213-sbw-4" />
 </head>
 
 <body
@@ -173,7 +178,8 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
         hidden
       ><span aria-hidden="true">☰</span></button>
       <nav class="sbw-site-nav" id="sbwSiteNavigation" aria-label="Navegação principal" data-sbw-site-nav>
-        <a href="../index.html#equipe-sbw" class="is-active" aria-current="location">Equipe</a>
+        <a href="../index.html#equipe-sbw">Equipes</a>
+        <a href="../index.html#criadores-sbw" class="is-active" aria-current="location">Criadores</a>
         <a href="../comunidades/comunidades.html">Comunidades</a>
         <a href="../blog/noticias.html">Notícias e vídeos</a>
         <a href="../pages/loja.html">SBW Concept</a>
@@ -193,7 +199,7 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
       <div class="sbw-creators-hero__content">
         <span class="sbw-creators-kicker">SaberWolf Esports</span>
 
-        <h1 id="creatorsTitle">Creators e equipe</h1>
+        <h1 id="creatorsTitle">Criadores e equipe</h1>
 
         <p>
           Conheça quem compete, comunica e cria conteúdo na SaberWolf Esports.
@@ -210,21 +216,21 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
           <img
             data-featured-avatar
             src="../assets/images/dlucca-sbw.png"
-            alt="D’Lucca, fundador e creator da SaberWolf Esports"
+            alt="D’Lucca, fundador e criador da SaberWolf Esports"
             width="170"
             height="170"
           />
         </div>
 
         <div class="sbw-featured-creator__body">
-          <span data-featured-role>Fundador e creator</span>
+          <span data-featured-role>Fundador e criador</span>
 
           <h2 id="sbwFeaturedCreatorName" data-featured-name>
             -SBW- | D’Lucca
           </h2>
 
           <p data-featured-description>
-            Fundador da -SBW-, creator e responsável por iniciativas de
+            Fundador da -SBW-, criador e responsável por iniciativas de
             conteúdo e comunidade da SaberWolf Esports.
           </p>
 
@@ -246,12 +252,12 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
 
             <div
               class="sbw-featured-creator__nav"
-              aria-label="Navegação dos creators oficiais"
+              aria-label="Navegação dos criadores oficiais"
             >
               <button
                 type="button"
                 data-feature-prev
-                aria-label="Creator anterior"
+                aria-label="Criador anterior"
                 aria-controls="sbwFeaturedCreator"
               >
                 ‹
@@ -260,7 +266,7 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
               <button
                 type="button"
                 data-feature-next
-                aria-label="Próximo creator"
+                aria-label="Próximo criador"
                 aria-controls="sbwFeaturedCreator"
               >
                 ›
@@ -277,19 +283,19 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
       aria-labelledby="officialCreatorsTitle"
     >
       <div class="sbw-creators-section-heading">
-        <span>Diretório oficial</span>
+        <span>Perfis da SBW</span>
 
-        <h2 id="officialCreatorsTitle">Perfis da SBW</h2>
+        <h2 id="officialCreatorsTitle">Criadores</h2>
 
         <p>
-          Encontre os perfis, as modalidades e os canais da equipe.
+          Acompanhe as lives e os vídeos de D’Lucca e TigerFurious.
         </p>
       </div>
 
       <div class="sbw-creators-grid" data-creators-grid>
         <!-- O script substitui este conteúdo pela listagem completa. -->
         <div class="sbw-creators-empty">
-          <p>Acesse os perfis da equipe.</p>
+          <p>Acesse os perfis dos criadores.</p>
 
           <div class="sbw-creators-fallback-actions">
             <a
@@ -299,14 +305,6 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
               Ver perfil de D’Lucca
             </a>
 
-            <a
-              class="sbw-creators-button"
-              href="./creator-elitz.html"
-            >
-              Ver perfil de EliTz
-            </a>
-
-            <a class="sbw-creators-button" href="./creator-kari-akane.html">Ver perfil de Kary Akane</a>
             <a class="sbw-creators-button" href="./creator-tiger-furious.html">Ver perfil de TigerFurious</a>
           </div>
 
@@ -320,6 +318,16 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
       </div>
     </section>
 
+    <section class="sbw-creators-official" aria-labelledby="teamProfilesTitle">
+      <div class="sbw-creators-section-heading">
+        <h2 id="teamProfilesTitle">Competição e comunicação</h2>
+      </div>
+      <div class="sbw-creators-grid" data-team-grid>
+        <a class="sbw-creators-button" href="./creator-elitz.html">Ver perfil de EliTz</a>
+        <a class="sbw-creators-button" href="./creator-kari-akane.html">Ver perfil de Kary Akane</a>
+      </div>
+    </section>
+
     <section
       class="sbw-creators-ecosystem"
       aria-labelledby="creatorEcosystemTitle"
@@ -328,7 +336,7 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
         <span>Ecossistema</span>
 
         <h2 id="creatorEcosystemTitle">
-          Como creators se conectam à -SBW-
+          O que os criadores fazem na SBW
         </h2>
       </div>
 
@@ -339,7 +347,7 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
           <h3>Comunidade</h3>
 
           <p>
-            Creators ajudam a aproximar jogadores, equipes e comunidades
+            Criadores ajudam a aproximar jogadores, equipes e comunidades
             das iniciativas da SaberWolf Esports.
           </p>
         </article>
@@ -372,7 +380,7 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
       aria-label="Chamada para creators"
     >
       <div>
-        <span>Creator ou comunidade?</span>
+        <span>Criador ou comunidade?</span>
 
         <h2>Quer se aproximar do ecossistema SaberWolf?</h2>
 

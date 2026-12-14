@@ -115,6 +115,11 @@ body.sbw-esports-page .sbw-site-header :where(a, button):focus-visible {
 }
 
 
+@media (min-width: 1200px) and (max-width: 1300px) {
+  .sbw-site-header__inner { gap: 14px; }
+  .sbw-site-nav { column-gap: 10px; }
+  .sbw-site-nav .sbw-theme-control__caption { display: none; }
+}
 @media (max-width: 1199px) {
   .sbw-site-header__inner {
     flex-wrap: wrap;

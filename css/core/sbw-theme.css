@@ -258,3 +258,181 @@ html[data-sbw-theme="light"][data-sbw-theme-page="offline"] main { background: v
 html[data-sbw-theme="light"][data-sbw-theme-page="offline"] h1 { color: var(--sbw-theme-text); }
 html[data-sbw-theme="light"][data-sbw-theme-page="offline"] p { color: var(--sbw-theme-muted); }
 html[data-sbw-theme="light"][data-sbw-theme-page="offline"] .sbw-offline-button--secondary { color: var(--sbw-theme-text); background: var(--sbw-theme-soft); border-color: var(--sbw-theme-border); }
+
+/* O recorte transparente usa a mesma base na equipe, no diretório e no perfil. */
+html[data-sbw-theme-site="esports"] body:is(.sbw-esports-page.sbw-site-light, .sbw-editorial-page) main img.sbw-portrait-elitz {
+  box-sizing: border-box;
+  padding: 3% 9% 0 0;
+  object-fit: cover;
+  object-position: center top;
+  background: radial-gradient(ellipse 65% 78% at 50% 45%,
+    color-mix(in srgb, var(--sbw-silver, #eceff2) 18%, transparent), transparent),
+    var(--sbw-navy, #010732);
+}
+
+/* SaberWolf Esports · Escuro e Automático com sistema escuro.
+   A paleta Preto também resolve para o tema dark, mas usa outro identificador. */
+@media screen {
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] {
+    --sbw-navy: #010732;
+    --sbw-silver: #eceff2;
+    --sbw-ink: #01060e;
+    --sbw-button-ink: #0a0d12;
+    --sbw-on-navy: color-mix(in srgb, var(--sbw-silver) 84%, var(--sbw-navy));
+    --sbw-rule: color-mix(in srgb, var(--sbw-silver) 32%, var(--sbw-navy));
+  }
+
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body:is(.sbw-site-light, .sbw-editorial-page, .hub--esports) {
+    --sbw-theme-page: var(--sbw-navy);
+    --sbw-theme-panel: var(--sbw-navy);
+    --sbw-theme-deep: var(--sbw-navy);
+    --sbw-theme-text: var(--sbw-silver);
+    --sbw-theme-muted: var(--sbw-on-navy);
+    --sbw-theme-accent: var(--sbw-silver);
+    --sbw-theme-border: var(--sbw-rule);
+    --sbw-theme-focus: var(--sbw-silver);
+    background: var(--sbw-navy);
+    color: var(--sbw-silver);
+  }
+
+  /* Cabeçalho e menus, inclusive no celular. */
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body .sbw-site-header[data-sbw-site-header],
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body .sbw-site-header[data-sbw-site-header].is-menu-ready .sbw-site-nav,
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body .sbw-site-header[data-sbw-site-header] .sbw-site-menu-toggle,
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body .sbw-site-header[data-sbw-site-header].is-menu-ready .sbw-site-nav a:not(.sbw-site-nav__championship) {
+    background-color: var(--sbw-navy);
+    color: var(--sbw-silver);
+    border-color: var(--sbw-rule);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body .sbw-site-header[data-sbw-site-header] .sbw-site-brand {
+    color: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body .sbw-site-header[data-sbw-site-header] .sbw-theme-mount--dark-header {
+    --sbw-theme-panel: var(--sbw-navy);
+    --sbw-theme-text: var(--sbw-silver);
+    --sbw-theme-border: var(--sbw-rule);
+    --sbw-theme-focus: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body .sbw-site-header[data-sbw-site-header] .sbw-site-nav__championship {
+    background: var(--sbw-silver);
+    color: var(--sbw-button-ink);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-site-nav a[aria-current] {
+    text-decoration: underline;
+    text-underline-offset: .35em;
+  }
+
+  /* Página inicial */
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body.sbw-arena.sbw-home-page {
+    --arena-bg: var(--sbw-navy);
+    --arena-hero: var(--sbw-navy);
+    --arena-ink: var(--sbw-ink);
+    --arena-text: var(--sbw-silver);
+    --arena-muted: var(--sbw-on-navy);
+    --arena-raised: var(--sbw-silver);
+    --arena-line: var(--sbw-rule);
+    --arena-silver: var(--sbw-silver);
+    --arena-white: var(--sbw-silver);
+    --arena-cobalt: var(--sbw-silver);
+    --arena-focus: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena .sbw-arena-actions .sbw-arena-primary,
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-lineup .sbw-home-person b {
+    color: var(--sbw-button-ink);
+    background: var(--sbw-silver);
+    border-color: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena .sbw-home-person {
+    --arena-text: var(--sbw-ink);
+    --arena-muted: var(--sbw-ink);
+    color: var(--sbw-ink);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-lineup .sbw-home-person b {
+    border-top: 1px solid color-mix(in srgb, var(--sbw-navy) 20%, var(--sbw-silver));
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena-agenda .sbw-arena-label,
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena-agenda :is(h2,a) { color: var(--sbw-ink); }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena .sbw-arena-agenda a:focus-visible { outline-color: var(--sbw-navy); }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena .sbw-home-story { color: var(--sbw-silver); }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena .sbw-home-project {
+    color: var(--sbw-silver);
+    background-color: var(--sbw-navy);
+    border: 1px solid var(--sbw-rule);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-arena .sbw-home-project:not(.sbw-home-project--concept) {
+    background-image: linear-gradient(120deg, var(--sbw-navy), var(--sbw-ink));
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-home-project :is(p,strong) { color: var(--sbw-silver); }
+
+  /* Páginas de elenco, comunidades, notícias, loja e parcerias. */
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body.sbw-editorial-page {
+    --ed-bg: var(--sbw-navy);
+    --ed-surface: var(--sbw-silver);
+    --ed-ink: var(--sbw-silver);
+    --ed-muted: var(--sbw-on-navy);
+    --ed-border: var(--sbw-rule);
+    --ed-action: var(--sbw-silver);
+    --ed-action-on: var(--sbw-button-ink);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-ed-hero {
+    background: linear-gradient(120deg, var(--sbw-navy), var(--sbw-ink));
+    color: var(--sbw-silver);
+    border-color: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-ed-hero :is(.sbw-ed-kicker,p) { color: var(--sbw-silver); }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-ed-hero .sbw-ed-btn {
+    --ed-action: var(--sbw-silver);
+    --ed-action-on: var(--sbw-button-ink);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-ed-card {
+    --ed-ink: var(--sbw-ink);
+    --ed-muted: var(--sbw-ink);
+    --ed-action: var(--sbw-navy);
+    --ed-action-on: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-editorial-page .sbw-site-footer { background: var(--sbw-navy); }
+
+  /* Fundo prata e tinta escura via variáveis locais, sem afetar títulos sobre o azul. */
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] main :is(
+    .sbw-creator-card, .sbw-creators-pillars article, .sbw-about-module-card,
+    .sbw-community-detail-mini-card, .sbw-about-text-card, .sbw-news-card, .hub-card
+  ) {
+    --sbw-theme-panel: var(--sbw-silver);
+    --sbw-theme-text: var(--sbw-ink);
+    --sbw-theme-muted: var(--sbw-ink);
+    --sbw-theme-accent: var(--sbw-navy);
+    --sbw-theme-border: color-mix(in srgb, var(--sbw-navy) 25%, var(--sbw-silver));
+    --sbw-theme-action: var(--sbw-silver);
+    --sbw-theme-page: var(--sbw-silver);
+    color: var(--sbw-ink);
+    background: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body.sbw-site-light main :is(
+    .sbw-creators-button, .sbw-about-button, .sbw-featured-creator__nav button,
+    .sbw-community-detail-actions a, .sbw-community-detail-social__links a,
+    .sbw-news-button, .sbw-error-button
+  ),
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-cookie-button:not(.sbw-cookie-button--ghost) {
+    --sbw-theme-panel: var(--sbw-silver);
+    --sbw-theme-action: var(--sbw-silver);
+    --sbw-theme-accent: var(--sbw-button-ink);
+    --sbw-theme-text: var(--sbw-button-ink);
+    color: var(--sbw-button-ink);
+    background: var(--sbw-silver);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-hub .hub-art { background: var(--sbw-navy); }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-hub .hub-card:hover {
+    background: var(--sbw-silver);
+    text-decoration: underline;
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] .sbw-hub :is(.hub-card--featured,.hub-card--discord) .hub-card__copy small {
+    color: var(--sbw-ink);
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body:is(.sbw-site-light,.sbw-editorial-page,.sbw-hub) main :is(a,button):focus-visible {
+    outline: 3px solid var(--sbw-silver);
+    outline-offset: 3px;
+  }
+  html[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body main :is(.sbw-arena-agenda,.sbw-ed-card) a:focus-visible {
+    outline-color: var(--sbw-navy);
+  }
+}

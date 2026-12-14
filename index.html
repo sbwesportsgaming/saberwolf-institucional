@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-sbw-theme-page="index">
 <head>
-  <script src="js/core/sbw-theme.js?v=20261021-black-1" data-sbw-theme-site="esports"></script>
+  <script src="js/core/sbw-theme.js?v=20261213-sbw-2" data-sbw-theme-site="esports"></script>
   <meta charset="UTF-8" />
   <meta name="google-adsense-account" content="ca-pub-9665192372492785" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,7 +12,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="SaberWolf Esports">
   <meta property="og:title" content="SaberWolf Esports">
-  <meta property="og:description" content="Conheça os atletas, creators e comunidades da SaberWolf Esports.">
+  <meta property="og:description" content="Conheça as equipes, os criadores e as comunidades da SaberWolf Esports.">
   <meta property="og:url" content="https://sbwgg.com.br/">
   <meta property="og:image" content="https://sbwgg.com.br/assets/home/sbw-social.jpg">
   <meta property="og:image:width" content="1200">
@@ -37,7 +37,7 @@
 
   <meta
     name="description"
-    content="Site oficial da SaberWolf Esports: organização, atletas, creators, notícias, projetos e comunidades."
+    content="Site oficial da SaberWolf Esports: organização, equipes, criadores, notícias, projetos e comunidades."
   />
 
   <meta name="theme-color" content="#0a0d12" />
@@ -78,11 +78,11 @@
 
   <script defer src="./js/core/sbw-routes.js"></script>
   <script defer src="./js/core/sbw-site-compliance.js?v=20261125-web-1"></script>
-  <link rel="stylesheet" href="./css/core/sbw-site-theme.css?v=20261127-header-1" />
+  <link rel="stylesheet" href="./css/core/sbw-site-theme.css?v=20261213-1" />
   <link rel="stylesheet" href="css/themes/dark/core/sbw-site-theme.css?v=20261020-theme-1" />
   <script defer src="./js/layout/sbw-site-nav.js?v=20261012-site-1"></script>
-  <link rel="stylesheet" href="css/core/sbw-theme.css?v=20261021-black-1" />
-  <link rel="stylesheet" href="./css/home/home-arena.css?v=20261127-4" />
+  <link rel="stylesheet" href="css/core/sbw-theme.css?v=20261213-sbw-4" />
+  <link rel="stylesheet" href="./css/home/home-arena.css?v=20261213-3" />
 </head>
 
 <body class="sbw-home-page sbw-arena sbw-esports-page sbw-site-light" data-sbw-active-page="home">
@@ -106,7 +106,8 @@
         hidden
       ><span aria-hidden="true">☰</span></button>
       <nav class="sbw-site-nav" id="sbwSiteNavigation" aria-label="Navegação principal" data-sbw-site-nav>
-        <a href="#equipe-sbw">Equipe</a>
+        <a href="#equipe-sbw">Equipes</a>
+        <a href="#criadores-sbw">Criadores</a>
         <a href="./comunidades/comunidades.html">Comunidades</a>
         <a href="./blog/noticias.html">Notícias e vídeos</a>
         <a href="./pages/loja.html">SBW Concept</a>
@@ -121,7 +122,7 @@
 <main class="sbw-home-shell" id="conteudo-principal" tabindex="-1">
     <section class="sbw-arena-hero" aria-labelledby="sbwHomeTitle">
       <figure class="sbw-arena-hero__media">
-        <img src="./assets/home/elitz.webp" width="600" height="635" alt="EliTz em um evento de jogos" fetchpriority="high" decoding="async" />
+        <img src="./assets/home/elitz-sbw-recorte.webp" width="1122" height="1402" alt="EliTz de braços cruzados com o uniforme azul da SaberWolf Esports" fetchpriority="high" decoding="async" />
         <figcaption>EliTz / Street Fighter 6</figcaption>
       </figure>
       <div class="sbw-arena-inner sbw-arena-hero__inner">
@@ -129,7 +130,8 @@
         <h1 id="sbwHomeTitle">O jogo<br /> <strong>vai além.</strong></h1>
         <p class="sbw-arena-hero__summary">Competição, conteúdo e comunidade.</p>
         <div class="sbw-arena-actions">
-          <a class="sbw-arena-primary" href="#equipe-sbw">Ver equipe <span aria-hidden="true">→</span></a>
+          <a class="sbw-arena-primary" href="#equipe-sbw">Ver equipes <span aria-hidden="true">→</span></a>
+          <a href="#criadores-sbw">Ver criadores <span aria-hidden="true">→</span></a>
           <a href="./pages/sobre.html">Nossa história <span aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -177,34 +179,46 @@
       </div>
     </section>
 
-    <section class="sbw-section sbw-home-discover" id="equipe-sbw" aria-labelledby="equipe-titulo">
-      <div class="sbw-section-heading">
-        <h2 id="equipe-titulo">Quem veste a SBW</h2>
-        <p>Conheça quem compete, comunica e cria conteúdo na SaberWolf.</p>
-      </div>
-      <div class="sbw-home-people">
-        <a class="sbw-home-person" href="./creators/creator-elitz.html">
-          <img src="./assets/home/elitz.webp" width="600" height="635" alt="" loading="lazy" decoding="async">
-          <span><strong>EliTz</strong> Atleta profissional de Street Fighter 6</span>
-        </a>
-        <a class="sbw-home-person" href="./creators/creator-kari-akane.html">
+    <div class="sbw-section sbw-home-discover sbw-lineup">
+      <section class="sbw-lineup__group" id="equipe-sbw" aria-labelledby="equipe-titulo">
+        <div class="sbw-section-heading">
+          <h2 id="equipe-titulo">Equipes</h2>
+        </div>
+        <div class="sbw-lineup__cards">
+          <a class="sbw-home-person" href="./atletas/atletas-sbw.html#street-fighter-6">
+            <img class="sbw-portrait-elitz" src="./assets/home/elitz-sbw-recorte.webp" width="1122" height="1402" alt="" loading="lazy" decoding="async">
+            <span><strong>Street Fighter 6</strong>EliTz · Atleta profissional</span>
+            <b>Ver elenco <i aria-hidden="true">→</i></b>
+          </a>
+        </div>
+      </section>
+
+      <section class="sbw-lineup__group" id="criadores-sbw" aria-labelledby="criadores-titulo">
+        <div class="sbw-section-heading">
+          <h2 id="criadores-titulo">Criadores</h2>
+        </div>
+        <div class="sbw-lineup__cards">
+          <a class="sbw-home-person" href="./creators/creator-dlucca.html">
+            <img class="sbw-portrait-dlucca" src="./assets/images/dlucca-sbw.webp" width="380" height="510" alt="" loading="lazy" decoding="async">
+            <span><strong>D’Lucca</strong>Fundador e criador de conteúdo</span>
+            <b>Ver perfil <i aria-hidden="true">→</i></b>
+          </a>
+          <a class="sbw-home-person" href="./creators/creator-tiger-furious.html">
+            <img class="sbw-portrait-tiger" src="./assets/home/tigerfurious.webp" width="301" height="650" alt="" loading="lazy" decoding="async">
+            <span><strong>TigerFurious</strong>Dota 2 e Just Chatting</span>
+            <b>Ver perfil <i aria-hidden="true">→</i></b>
+          </a>
+        </div>
+      </section>
+
+      <div class="sbw-lineup__more">
+        <a class="sbw-lineup__press" href="./creators/creator-kari-akane.html">
           <img src="./assets/images/kary-akane-retrato.jpg" width="343" height="440" alt="" loading="lazy" decoding="async">
-          <span><strong>Kary Akane</strong> Comunicadora da SBW · Fundadora e presidente da Fighting Girls Community</span>
+          <span><strong>Kary Akane</strong>Comunicação da SBW · Fundadora e presidente da Fighting Girls Community</span>
         </a>
-        <a class="sbw-home-person" href="./creators/creator-dlucca.html">
-          <img src="./assets/images/dlucca-sbw.webp" width="380" height="510" alt="" loading="lazy" decoding="async">
-          <span><strong>D’Lucca</strong> Fundador e creator</span>
-        </a>
-        <a class="sbw-home-person" href="./creators/creator-tiger-furious.html">
-          <img src="./assets/home/tigerfurious.webp" width="301" height="650" alt="" loading="lazy" decoding="async">
-          <span><strong>TigerFurious</strong> Dota 2 e Just Chatting · Vice-presidente da Fighting Girls Community</span>
-        </a>
+        <a class="sbw-home-textlink" href="./creators/creators.html">Ver todos os perfis <span aria-hidden="true">→</span></a>
       </div>
-      <div class="sbw-home-discover__actions">
-        <a class="sbw-home-textlink" href="./atletas/atletas-sbw.html">Ver atletas por modalidade</a>
-        <a class="sbw-home-textlink" href="./creators/creators.html">Ver todos os perfis</a>
-      </div>
-    </section>
+    </div>
 
     <section class="sbw-section sbw-home-discover" aria-label="Vestuário e parcerias">
       <div class="sbw-home-projects">

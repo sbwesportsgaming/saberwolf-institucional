@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-sbw-theme-page="creators-creator-elitz">
 <head>
-  <script src="../js/core/sbw-theme.js?v=20261021-black-1" data-sbw-theme-site="esports"></script>
+  <script src="../js/core/sbw-theme.js?v=20261213-sbw-2" data-sbw-theme-site="esports"></script>
   <meta charset="UTF-8" />
 
   <meta
@@ -57,12 +57,15 @@
 
   <meta
     property="og:image"
-    content="https://sbwgg.com.br/assets/home/elitz.jpeg"
+    content="https://sbwgg.com.br/assets/home/elitz-sbw-recorte.jpg"
   />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1122" />
+  <meta property="og:image:height" content="1402" />
 
   <meta
     property="og:image:alt"
-    content="Retrato de EliTz"
+    content="EliTz com o uniforme da SaberWolf Esports em fundo azul-marinho"
   />
 
   <link rel="stylesheet" href="../css/creators.css" />
@@ -90,14 +93,21 @@
       overflow-wrap: anywhere;
     }
 
-    .sbw-creator-detail-body .sbw-featured-creator__media {
+    #sbwCreatorProfilePage .sbw-featured-creator__media {
       width: 100%;
-      max-width: 220px;
+      max-width: 360px;
+      aspect-ratio: 1122 / 1402;
+    }
+
+    @media (min-width: 681px) {
+      #sbwCreatorProfilePage .sbw-featured-creator {
+        grid-template-columns: minmax(0, min(36%, 360px)) minmax(0, 1fr);
+      }
     }
 
     .sbw-creator-detail-body .sbw-featured-creator__media img {
       display: block;
-      object-position: center;
+      object-position: center top;
     }
 
     .sbw-creator-detail-body .sbw-creators-button:focus-visible {
@@ -105,11 +115,6 @@
       outline-offset: 4px;
     }
 
-    @media (max-width: 980px) {
-      body.sbw-creator-detail-body .sbw-creators-page {
-        
-      }
-    }
   </style>
 
   <script defer src="../js/core/sbw-routes.js"></script>
@@ -120,7 +125,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Sora:wght@600;700;800&amp;display=swap" />
-  <link rel="stylesheet" href="../css/core/sbw-site-theme.css?v=20261127-header-1" />
+  <link rel="stylesheet" href="../css/core/sbw-site-theme.css?v=20261213-1" />
   <link rel="stylesheet" href="../css/themes/dark/core/sbw-site-theme.css?v=20261020-theme-1" />
   <script defer src="../js/layout/sbw-site-nav.js?v=20261012-site-1"></script>
   <style data-sbw-theme-inline>
@@ -129,7 +134,7 @@ html[data-sbw-theme="dark"] .sbw-creator-detail-body .sbw-creators-button:focus-
     outline: 2px solid var(--sbw-theme-border)
 }
   </style>
-  <link rel="stylesheet" href="../css/core/sbw-theme.css?v=20261021-black-1" />
+  <link rel="stylesheet" href="../css/core/sbw-theme.css?v=20261213-sbw-4" />
 </head>
 
 <body
@@ -154,7 +159,8 @@ html[data-sbw-theme="dark"] .sbw-creator-detail-body .sbw-creators-button:focus-
         hidden
       ><span aria-hidden="true">☰</span></button>
       <nav class="sbw-site-nav" id="sbwSiteNavigation" aria-label="Navegação principal" data-sbw-site-nav>
-        <a href="../index.html#equipe-sbw" class="is-active" aria-current="location">Equipe</a>
+        <a href="../index.html#equipe-sbw" class="is-active" aria-current="location">Equipes</a>
+        <a href="../index.html#criadores-sbw">Criadores</a>
         <a href="../comunidades/comunidades.html">Comunidades</a>
         <a href="../blog/noticias.html">Notícias e vídeos</a>
         <a href="../pages/loja.html">SBW Concept</a>
@@ -180,10 +186,11 @@ html[data-sbw-theme="dark"] .sbw-creator-detail-body .sbw-creators-button:focus-
     >
       <div class="sbw-featured-creator__media">
         <img
-          src="../assets/home/elitz.jpeg"
-          alt="Retrato de EliTz"
-          width="220"
-          height="220"
+          class="sbw-portrait-elitz"
+          src="../assets/home/elitz-sbw-recorte.webp"
+          alt="EliTz de boné e braços cruzados com o uniforme da SaberWolf Esports"
+          width="1122"
+          height="1402"
         />
       </div>
 
