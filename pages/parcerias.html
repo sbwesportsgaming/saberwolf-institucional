@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-sbw-theme-page="editorial">
+<html lang="pt-BR" data-sbw-theme-page="editorial" class="sbw-review">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
-  <script src="../js/core/sbw-theme.js?v=20261213-sbw-2" data-sbw-theme-site="esports"></script>
+  <script src="../js/core/sbw-theme.js?v=20261217-r2" data-sbw-theme-site="esports"></script>
   <link rel="stylesheet" href="../css/core/sbw-editorial.css?v=20261125-web-1">
   <link rel="stylesheet" href="../css/core/sbw-site-theme.css?v=20261213-1">
   <link rel="stylesheet" href="../css/themes/dark/core/sbw-site-theme.css?v=20261020-theme-1">
@@ -30,44 +30,22 @@
   <link rel="stylesheet" href="../css/core/sbw-theme.css?v=20261213-sbw-2">
   <script defer src="../js/core/sbw-routes.js"></script>
   <script defer src="../js/layout/sbw-site-nav.js?v=20261012-site-1"></script>
-  <script defer src="../js/core/sbw-site-compliance.js?v=20261125-web-1"></script>
+  <script defer src="../js/core/sbw-site-compliance.js?v=20261217-r2"></script>
+  <link rel="stylesheet" href="../css/core/sbw-refinamento.css?v=20261217-r2"><script defer src="../js/layout/sbw-refinamento.js?v=20261217-r2"></script>
 </head>
 <body class="sbw-editorial-page">
   <a class="sbw-site-skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
-  <header class="sbw-site-header" data-sbw-site-header>
-    <div class="sbw-site-header__inner">
-      <a class="sbw-site-brand" href="../index.html" aria-label="SaberWolf Esports — início">
-        <img src="../assets/images/sbw-esports-oficial-mobile.webp" width="33" height="40" alt="" />
-        <span>SaberWolf Esports</span>
-      </a>
-      <button
-        class="sbw-site-menu-toggle"
-        type="button"
-        aria-label="Abrir menu principal"
-        aria-controls="sbwSiteNavigation"
-        aria-expanded="false"
-        data-sbw-site-menu-toggle
-        hidden
-      ><span aria-hidden="true">☰</span></button>
-      <nav class="sbw-site-nav" id="sbwSiteNavigation" aria-label="Navegação principal" data-sbw-site-nav>
-        <a href="../index.html#equipe-sbw">Equipes</a>
-        <a href="../index.html#criadores-sbw">Criadores</a>
-        <a href="../comunidades/comunidades.html">Comunidades</a>
-        <a href="../blog/noticias.html">Notícias e vídeos</a>
-        <a href="../pages/loja.html">SBW Concept</a>
-        <a href="../pages/parcerias.html" class="is-active" aria-current="page">Parcerias</a>
-        <a class="sbw-site-nav__championship" href="https://sbwchampionship.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir SBW Championship em nova aba">
-          SBW Championship <span aria-hidden="true">↗</span>
-        </a>
-      </nav>
-    </div>
-  </header>
+  <header class="sbw-review-header" data-review-header><div class="sbw-review-bar">
+<a class="sbw-review-brand" href="../index.html" aria-label="SaberWolf Esports, início"><img src="../assets/refresh/escudo-sbw.webp" width="72" height="72" alt=""></a>
+<nav class="sbw-review-nav" id="sbwReviewNavigation" aria-label="Navegação principal"><div class="sbw-review-nav__group"><a href="../index.html">Início</a><a href="../atletas/atletas-sbw.html">Equipes</a><a href="../creators/creators.html">Criadores</a><a href="../comunidades/comunidades.html">Comunidades</a></div><div class="sbw-review-nav__group"><a href="../blog/noticias.html">Notícias</a><a href="../pages/loja.html">Loja</a><a href="../pages/parcerias.html" aria-current="page">Parcerias</a><a href="https://sbwchampionship.com/" target="_blank" rel="noopener noreferrer">Championship ↗</a></div></nav>
+<div class="sbw-review-tools"><button class="sbw-review-icon sbw-review-menu" type="button" data-menu aria-label="Abrir menu" aria-controls="sbwReviewNavigation" aria-expanded="false">☰</button><button class="sbw-review-icon" data-search type="button" aria-label="Pesquisar no site"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div></div></header>
+<dialog class="sbw-review-search" id="sbwReviewSearch" aria-labelledby="sbwReviewSearchTitle"><header><h2 id="sbwReviewSearchTitle">Pesquisar</h2><form method="dialog"><button class="sbw-review-icon" aria-label="Fechar pesquisa">×</button></form></header><input type="search" placeholder="Ex.: Equipes, EliTz, Criadores" aria-label="Buscar páginas, jogos e pessoas"><ul></ul><p hidden role="status">Nenhum resultado.</p></dialog>
   <main id="conteudo-principal" tabindex="-1">
     <section class="sbw-ed-hero" aria-labelledby="pagina-titulo">
       <div class="sbw-ed-width sbw-ed-hero__inner">
         <div>
 
-          <h1 id="pagina-titulo">Parcerias com a SBW</h1>
+          <h1 id="pagina-titulo">Parcerias com a -SBW-</h1>
           <p>Conecte sua marca à comunidade gamer por meio de conteúdo, competições e projetos da SaberWolf Esports.</p>
           <div class="sbw-ed-actions">
           <a class="sbw-ed-btn" href="#contato-comercial">Fale sobre parcerias</a>
@@ -104,20 +82,15 @@
       <p>Para propostas de patrocínio, campanhas ou projetos conjuntos, fale com o <strong>SBW Project</strong>. Conte um pouco sobre sua marca, o objetivo da ação e o prazo previsto.</p>
       <div class="sbw-ed-actions">
           <a class="sbw-ed-btn" href="mailto:sbwprojectt@gmail.com?subject=Parceria%20com%20a%20SaberWolf%20Esports">Enviar proposta ao SBW Project</a>
+          <button type="button" class="sbw-ed-btn sbw-review-copy" data-review-copy="sbwprojectt@gmail.com">Copiar e-mail</button>
           <a class="sbw-ed-btn sbw-ed-btn--quiet" href="https://sbwproject.com/#contato">Ver contatos do SBW Project</a>
         </div>
+        <p class="sbw-review-contact-address"><strong>sbwprojectt@gmail.com</strong> <span role="status" data-review-copy-status></span></p>
     </section>
   </main>
-  <footer class="sbw-site-footer" data-sbw-site-footer>
-    <div class="sbw-site-footer__inner">
-      <p class="sbw-site-footer__copy">© 2026 SaberWolf Esports.</p>
-      <nav class="sbw-site-footer__legal" aria-label="Links do rodapé">
-        <a href="../links/index.html">Links oficiais</a>
-        <a href="../pages/termos.html">Termos</a>
-        <a href="../pages/privacidade.html">Privacidade</a>
-        <a href="../pages/cookies.html">Cookies</a>
-      </nav>
-    </div>
-  </footer>
+  <footer class="sbw-site-footer sbw-review-footer" data-sbw-site-footer>
+   <div class="sbw-site-footer__inner"><p class="sbw-site-footer__copy">© 2026 SaberWolf Esports. Todos os direitos reservados.</p>
+   <nav class="sbw-site-footer__legal" aria-label="Informações legais"><a href="../pages/cookies.html">Cookies</a><a href="../pages/privacidade.html">Privacidade</a><a href="../pages/termos.html">Termos</a></nav></div>
+ </footer>
 </body>
 </html>

@@ -397,8 +397,9 @@
               type="button"
               class="sbw-cookie-button sbw-cookie-button--ghost"
               data-sbw-cookie-necessary
-            >Somente necessários</button>
+            >Rejeitar todos</button>
 
+            <button type="button" class="sbw-cookie-button" data-sbw-cookie-modal-accept>Aceitar todos</button>
             <button
               type="button"
               class="sbw-cookie-button"
@@ -467,9 +468,14 @@
     modal
       .querySelector("[data-sbw-cookie-necessary]")
       .addEventListener("click", () => {
-        saveConsent({ externalMedia: false });
+        saveConsent({ analytics: false, externalMedia: false });
         closeModal();
       });
+
+    modal.querySelector("[data-sbw-cookie-modal-accept]").addEventListener("click", () => {
+      saveConsent({ analytics: true, externalMedia: true });
+      closeModal();
+    });
 
     modal
       .querySelector("[data-sbw-cookie-save]")
@@ -504,7 +510,7 @@
       >
         <div class="sbw-cookie-banner__text">
           <strong>Cookies e preferências</strong>
-          <span>Você pode permitir métricas de visita e ajustar vídeos externos em Preferências.</span>
+          <span>Escolha se deseja aceitar cookies opcionais de métricas e conteúdo externo. Os cookies necessários sempre ficam ativos.</span>
           <span><a data-sbw-legal-link="pages/privacidade.html">Privacidade</a> · <a data-sbw-legal-link="pages/cookies.html">Cookies</a></span>
         </div>
 
@@ -513,8 +519,8 @@
             type="button"
             class="sbw-cookie-button sbw-cookie-button--ghost"
             data-sbw-cookie-necessary
-          >Somente necessários</button>
-          <button type="button" class="sbw-cookie-button" data-sbw-cookie-accept>Permitir métricas</button>
+          >Rejeitar todos</button>
+          <button type="button" class="sbw-cookie-button" data-sbw-cookie-accept>Aceitar todos</button>
           <button
             type="button"
             class="sbw-cookie-button sbw-cookie-button--ghost"
@@ -529,13 +535,13 @@
     document.body.appendChild(banner);
 
     banner.querySelector("[data-sbw-cookie-accept]").addEventListener("click", () => {
-      saveConsent({ analytics: true, externalMedia: currentConsent?.externalMedia === true });
+      saveConsent({ analytics: true, externalMedia: true });
     });
 
     banner
       .querySelector("[data-sbw-cookie-necessary]")
       .addEventListener("click", () => {
-        saveConsent({ externalMedia: false });
+        saveConsent({ analytics: false, externalMedia: false });
       });
   }
 

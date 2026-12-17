@@ -1,0 +1,72 @@
+/* Revisão local da identidade institucional. */
+html.sbw-review{--review-bg:#071223;--review-panel:#112542;--review-ink:#f4f8ff;--review-muted:#a7b9d3;--review-line:#3a5574;--review-accent:#69d3ff;--sbw-theme-page:var(--review-bg)!important;--sbw-theme-panel:var(--review-panel)!important;--sbw-theme-raised:#142d4c!important;--sbw-theme-soft:#0e1d34!important;--sbw-theme-field:#111f36!important;--sbw-theme-deep:#06101f!important;--sbw-theme-text:var(--review-ink)!important;--sbw-theme-muted:var(--review-muted)!important;--sbw-theme-border:var(--review-line)!important;--sbw-theme-accent:var(--review-accent)!important;--sbw-theme-focus:var(--review-accent)!important;--sbw-site-dark:#0a1628;--sbw-creators-bg:var(--review-bg);--sbw-creators-text:var(--review-ink);--sbw-creators-muted:var(--review-muted);color-scheme:dark;scroll-padding-top:90px}
+html.sbw-review body:not(.sbw-admin-page){color-scheme:dark!important;background:radial-gradient(ellipse at 78% 8%,#142d53,transparent 44rem),#071223!important;color:var(--review-ink)}
+html.sbw-review body.sbw-arena{--arena-ink:#0a172a;--arena-hero:#0d203b;--arena-silver:#12253e;--arena-white:var(--review-ink);--arena-cobalt:#286493;--arena-focus:var(--review-accent);--arena-bg:var(--review-bg);--arena-raised:var(--review-panel);--arena-text:var(--review-ink);--arena-muted:var(--review-muted);--arena-line:var(--review-line)}
+html.sbw-review .sbw-arena-agenda,html.sbw-review .sbw-arena-agenda p,html.sbw-review .sbw-arena-agenda h2{color:var(--review-ink)}
+.sbw-review-header{height:105px}
+.sbw-review-bar{box-sizing:border-box;display:grid;grid-template-columns:1fr 54px 1fr;align-items:center;position:fixed;z-index:300;top:14px;left:50%;transform:translateX(-50%);width:min(1100px,calc(100% - 32px));min-height:74px;padding:4px 13px;background:#0a1628f5;border:1px solid #354866;border-radius:18px;box-shadow:0 12px 34px #02081370;transition:top .22s,min-height .22s,border-radius .22s}
+.sbw-review-header.is-compact .sbw-review-bar{top:5px;min-height:53px;border-radius:13px}
+.sbw-review-brand{grid-column:2;grid-row:1;justify-self:center;display:block;line-height:0}
+.sbw-review-brand img{display:block;width:72px;height:72px;object-fit:contain;clip-path:polygon(20% 24%,30.8% 19%,32% 14%,35% 11.6%,40% 17.3%,48% 14.7%,58% 14.9%,66% 16.4%,70% 11.6%,72.8% 14%,74.5% 19%,84% 23.8%,85% 30%,85.4% 40%,84.6% 50%,82% 59%,77.8% 67%,71% 75%,64% 81%,52.5% 89%,46% 85%,39% 80%,32% 74%,26.5% 67%,23% 60%,20.7% 50%,19.5% 40%,19.6% 30%);filter:brightness(1.08);transition:width .22s,height .22s}
+.sbw-review-header.is-compact .sbw-review-brand img{width:49px;height:49px}
+.sbw-review-nav{grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:1fr 1fr;column-gap:81px;align-items:center;padding-right:43px}
+.sbw-review-nav__group{display:flex;gap:clamp(8px,1.25vw,20px);align-items:center;white-space:nowrap}
+.sbw-review-nav__group:first-child{justify-content:flex-end}
+.sbw-review-nav a{font:650 .86rem system-ui,sans-serif;color:#c8d5e6!important;text-decoration:none;display:inline-flex;align-items:center;min-height:42px}
+.sbw-review-nav a:hover,.sbw-review-nav a[aria-current]{color:var(--review-accent)!important}
+.sbw-review-tools{grid-column:3;grid-row:1;justify-self:end;z-index:1;display:flex;gap:5px}
+.sbw-review-icon{display:grid;place-items:center;min-width:39px;min-height:39px;padding:6px;color:var(--review-ink);background:#142641;border:1px solid var(--review-line);border-radius:9px;cursor:pointer;font-size:18px}
+.sbw-review-menu{display:none}
+.sbw-review-header a:focus-visible,.sbw-review-header button:focus-visible,.sbw-review-search input:focus-visible,.sbw-review-search a:focus-visible{outline:2px solid var(--review-accent);outline-offset:3px}
+.sbw-review-search{box-sizing:border-box;width:min(490px,calc(100% - 32px));max-height:80vh;color:var(--review-ink);background:#10223c;border:1px solid var(--review-line);border-radius:15px;padding:20px;z-index:301;font:16px system-ui}
+.sbw-review-search::backdrop{background:#020712bd}.sbw-review-search header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.sbw-review-search h2{color:var(--review-ink);margin:0;font-size:1.35rem}.sbw-review-search input{width:100%;padding:10px;border:1px solid var(--review-line);border-radius:8px;background:#071223;color:var(--review-ink);font:inherit}.sbw-review-search ul{list-style:none;margin:12px 0 0;padding:0;max-height:43vh;overflow:auto}.sbw-review-search ul a{display:block;padding:7px 2px;color:var(--review-accent)}
+html.sbw-review .sbw-site-footer{background:#0a172a;color:var(--review-muted);border-top:1px solid var(--review-line)}
+.sbw-review-content{width:min(1120px,calc(100% - 36px));margin:0 auto;padding:42px 0 85px}.sbw-review-content h1{font:800 clamp(2.6rem,6vw,5.2rem)/1 system-ui;letter-spacing:-.055em;color:var(--review-ink);margin:12px 0 14px}.sbw-review-content h2{color:var(--review-ink);margin:0 0 5px}.sbw-review-content p{color:var(--review-muted)}.sbw-review-eyebrow{letter-spacing:.14em;font-size:.76rem;text-transform:uppercase;font-weight:750;color:var(--review-accent)!important}.sbw-review-back{color:var(--review-accent);display:inline-block;margin-bottom:24px}.sbw-review-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:34px 0}.sbw-review-game{padding:22px;background:radial-gradient(ellipse at 85% 18%,#294569,transparent 75%),#101f35;border:1px solid var(--review-line);border-radius:16px;color:var(--review-ink);text-decoration:none;min-height:211px;display:grid;align-content:end;gap:8px}.sbw-review-game img{display:block;width:min(244px,100%);height:84px;object-fit:contain;object-position:left center;margin-bottom:8px}.sbw-review-game__name{font:800 clamp(1.75rem,5vw,2.65rem)/1.1 system-ui}.sbw-review-game small{color:var(--review-muted)}.sbw-review-image-text{font-weight:900;font-style:italic;letter-spacing:-.06em;font-size:clamp(2rem,5vw,3.3rem);line-height:.95;color:#b9eaff}
+.sbw-review-move,.sbw-review-game,html.sbw-review .sbw-arena-agenda article,html.sbw-review .sbw-creator-card{transition:transform .22s,box-shadow .22s,border-color .22s}
+.sbw-review-move:hover,.sbw-review-move:focus-visible,.sbw-review-game:hover,.sbw-review-game:focus-visible,html.sbw-review .sbw-arena-agenda article:hover,html.sbw-review .sbw-creator-card:hover{transform:translateY(-5px);border-color:#71add1;box-shadow:0 14px 33px #010b1b75}
+.sbw-review-athlete{max-width:370px;border:1px solid #6599c54d;border-radius:18px;overflow:hidden;background:#78bfff0a;display:block;color:var(--review-ink);text-decoration:none;margin-top:25px}
+.sbw-review-athlete__photo{height:335px;overflow:hidden;display:flex;justify-content:center;align-items:end}.sbw-review-athlete__photo img{max-width:100%;height:100%;object-fit:contain;object-position:bottom;transition:transform .28s;transform-origin:50% 72%}
+.sbw-review-athlete:hover img,.sbw-review-athlete:focus-visible img{transform:scale(1.065)}.sbw-review-athlete__info{display:block;padding:15px 18px 20px;border-top:1px solid #6599c54d}.sbw-review-athlete__info strong,.sbw-review-athlete__info small{display:block}.sbw-review-athlete__info strong{font-size:1.4rem}.sbw-review-athlete__info small{color:var(--review-muted)}
+html.sbw-review .sbw-home-person{background:#78bfff0a;color:var(--review-ink);border-color:#6599c54d}html.sbw-review .sbw-home-person span,html.sbw-review .sbw-home-person b{background:transparent;color:var(--review-ink)}
+.sbw-review-empty{padding:25px;border:1px dashed var(--review-line);border-radius:14px;margin:30px 0}
+@media(max-width:1100px){.sbw-review-bar{grid-template-columns:1fr 1fr;padding:4px 9px}.sbw-review-brand{grid-column:1;justify-self:start}.sbw-review-tools{grid-column:2}.sbw-review-menu{display:grid}.sbw-review-nav{display:none;position:absolute;inset:calc(100% + 5px) 0 auto;background:#0a1628;border:1px solid var(--review-line);border-radius:14px;padding:12px}.sbw-review-nav.is-open{display:flex;gap:0 14px;flex-wrap:wrap}.sbw-review-nav__group{flex-wrap:wrap;white-space:normal}.sbw-review-nav__group:first-child{justify-content:flex-start}}
+@media(max-width:590px){.sbw-review-header{height:88px}.sbw-review-brand img{width:60px;height:60px}.sbw-review-bar{top:9px;min-height:62px}.sbw-review-games{grid-template-columns:1fr}.sbw-review-content{padding-top:30px}.sbw-review-athlete__photo{height:290px}}
+@media(prefers-reduced-motion:reduce){.sbw-review-bar,.sbw-review-brand img,.sbw-review-move,.sbw-review-game,.sbw-review-athlete__photo img,html.sbw-review .sbw-arena-agenda article,html.sbw-review .sbw-creator-card{transition:none!important;transform:none!important}.sbw-review-bar{transform:translateX(-50%)!important}}
+/* A mesma paleta da amostra, inclusive nas superfícies que tinham contraste próprio. */
+html.sbw-review[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"]{--sbw-navy:#071223!important;--sbw-navy-soft:#112542!important;--sbw-silver:#e8f2ff!important;--sbw-on-navy:#a7b9d3!important;--sbw-rule:#3a5574!important}
+html.sbw-review[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body{--sbw-theme-page:#071223!important;--sbw-theme-panel:#112542!important;--sbw-theme-accent:#69d3ff!important;--sbw-theme-text:#f4f8ff!important;--sbw-theme-muted:#a7b9d3!important;--sbw-theme-border:#3a5574!important}
+html.sbw-review[data-sbw-theme-site="esports"][data-sbw-theme-palette="dark"] body.sbw-arena.sbw-home-page{--arena-bg:#071223;--arena-hero:#0d203b;--arena-ink:#0a172a;--arena-raised:#112542;--arena-silver:#12253e;--arena-cobalt:#286493;--arena-text:#f4f8ff}
+html.sbw-review body.sbw-creators-body :is(.sbw-creators-hero,.sbw-creators-official,.sbw-creators-ecosystem,.sbw-creators-cta,.sbw-featured-creator,.sbw-creator-card){
+ color:#f4f8ff!important;background:#112542!important;border-color:#3a5574!important
+}
+html.sbw-review body.sbw-creators-body :is(.sbw-creators-hero,.sbw-creators-official,.sbw-creators-ecosystem,.sbw-creators-cta,.sbw-featured-creator,.sbw-creator-card) :is(h1,h2,h3,strong){color:#f4f8ff!important}
+html.sbw-review body.sbw-creators-body :is(.sbw-creators-hero,.sbw-creators-official,.sbw-creators-ecosystem,.sbw-creators-cta,.sbw-featured-creator,.sbw-creator-card) p{color:#a7b9d3!important}
+html.sbw-review body.sbw-creators-body .sbw-creators-official{padding:clamp(16px,3vw,32px)}
+html.sbw-review body.sbw-creators-body .sbw-featured-creator__nav button{background:#0e1d34!important;color:#e8f2ff!important;border-color:#3a5574!important}
+@media(min-width:1101px){.sbw-review-nav{padding-inline:43px;column-gap:114px}}
+/* Revisão de leitura e cartões reutilizados entre as áreas. */
+html.sbw-review body.sbw-arena #sbwHomeTitle strong{color:#a6e0ff!important;text-shadow:0 2px 14px #030a17,0 2px 5px #030a17}
+html.sbw-review body.sbw-arena .sbw-arena-label{color:#b6cae0}
+html.sbw-review .sbw-review-creators-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+html.sbw-review .sbw-review-creator{max-width:none;min-width:0;margin:0;display:flex;flex-direction:column;outline-offset:4px;background:transparent!important;}
+html.sbw-review .sbw-review-creator .sbw-review-athlete__info{flex:1;padding:15px 15px 18px;color:#f4f8ff;background:#6bb7ef08}
+html.sbw-review .sbw-review-creator .sbw-review-athlete__photo{height:clamp(230px,25vw,315px);position:relative}
+html.sbw-review .sbw-review-creator .sbw-review-athlete__photo img{width:100%;max-width:100%;height:100%;object-fit:cover;object-position:center 26%;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
+html.sbw-review .sbw-review-creator--elitz .sbw-review-athlete__photo img{object-fit:contain;object-position:center bottom;mask-image:none}
+html.sbw-review .sbw-review-creator--tiger .sbw-review-athlete__photo img{object-position:center 23%}
+.sbw-review-creator__description{display:block;margin-top:9px;color:var(--review-muted);font:400 .9rem/1.48 system-ui}
+html.sbw-review .sbw-review-news-card{background:transparent!important;border:1px solid #6599c54d!important;transform:none;transition:transform .22s,border-color .22s,box-shadow .22s;overflow:hidden}
+html.sbw-review .sbw-review-news-card :is(h3,p){color:var(--review-ink)!important}
+html.sbw-review .sbw-review-news-card img{transition:transform .25s;transform-origin:50% 50%}
+html.sbw-review .sbw-review-news-card:hover,html.sbw-review .sbw-review-news-card:focus-within{transform:translateY(-5px);border-color:var(--review-accent)!important;box-shadow:0 15px 28px #020a18a0}
+html.sbw-review .sbw-review-news-card:hover img,html.sbw-review .sbw-review-news-card:focus-within img{transform:scale(1.04)}
+html.sbw-review .sbw-review-footer .sbw-site-footer__inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding-block:22px;text-align:center}
+html.sbw-review .sbw-review-footer .sbw-site-footer__legal{justify-content:center;align-items:center}
+.sbw-review-copy{font:inherit;cursor:pointer}.sbw-review-contact-address{font-size:.96rem;overflow-wrap:anywhere}.sbw-review-contact-address [role=status]{display:inline-block;margin-left:8px;color:var(--review-accent)}
+@media(max-width:920px){html.sbw-review .sbw-review-creators-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){html.sbw-review .sbw-review-creators-grid{grid-template-columns:minmax(0,1fr)}html.sbw-review .sbw-review-creator .sbw-review-athlete__photo{height:305px}}
+@media(prefers-reduced-motion:reduce){html.sbw-review .sbw-review-news-card,html.sbw-review .sbw-review-news-card img{transition:none!important;transform:none!important}}
+/* Recorte de apresentação, sem modificar as fotos originais. */
+html.sbw-review .sbw-review-creator--dl img{clip-path:polygon(0 36%,8% 32%,20% 31%,25% 34%,25% 25%,27% 17%,34% 10%,42% 6%,49% 4%,52% 2%,55% 4%,66% 7%,73% 12%,77% 20%,79% 32%,82% 33%,81% 40%,77% 48%,75% 55%,88% 59%,100% 67%,100% 100%,0 100%,0 65%,8% 53%,0 48%)}
+html.sbw-review .sbw-review-creator--tiger img{clip-path:polygon(0 2%,52% 0,64% 2%,76% 5%,82% 10%,89% 15%,94% 23%,100% 33%,100% 86%,94% 94%,97% 100%,0 100%)}
+html.sbw-review .sbw-review-creator--kary img{clip-path:polygon(0 34%,6% 20%,12% 11%,24% 4%,39% 0,100% 0,100% 100%,0 100%)}

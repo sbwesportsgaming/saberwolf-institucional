@@ -17,7 +17,7 @@
   var scheduled = false;
   var colors = {
     project: { light: "#f3f4f6", dark: "#11151b", black: "#000000" },
-    esports: { light: "#ffffff", dark: "#010732", black: "#000000" },
+    esports: { light: "#ffffff", dark: "#071223", black: "#000000" },
     championship: { light: "#dde2e8", dark: "#081321", black: "#000000" }
   };
   if (!Object.prototype.hasOwnProperty.call(colors, site)) site = "project";
@@ -31,11 +31,13 @@
   catch (error) { /* A aparência também funciona com armazenamento bloqueado. */ }
 
   function resolved() {
+    if (root.classList.contains("sbw-review")) return "dark";
     if (preference === "black") return "dark";
     return preference === "system" ? (media && media.matches ? "dark" : "light") : preference;
   }
 
   function resolvedPalette() {
+    if (root.classList.contains("sbw-review")) return "dark";
     return preference === "black" ? "black" : resolved();
   }
 
@@ -110,6 +112,7 @@
   }
 
   function mountControl() {
+    if (root.classList.contains("sbw-review")) return;
     if (!document.body) return;
     var sidebar = document.querySelector("#sbwChampionshipSidebar, #sbwSidebar");
     var destination = document.querySelector("[data-sbw-theme-mount]");

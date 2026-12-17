@@ -461,7 +461,7 @@
 
     const team = qs("[data-team-grid]");
     if (team) {
-      team.innerHTML = profiles.filter(profile => !profile.isCreator).map(renderCreatorCard).join("");
+      team.innerHTML = profiles.filter(profile => !profile.isCreator && (!document.documentElement.classList.contains("sbw-review") || profile.id !== "elitz")).map(renderCreatorCard).join("");
       qsa("img", team).forEach(bindImageFallback);
     }
     bindFilters();

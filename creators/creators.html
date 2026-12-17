@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-sbw-theme-page="creators-creators">
+<html lang="pt-BR" data-sbw-theme-page="creators-creators" class="sbw-review">
 <head>
-  <script src="../js/core/sbw-theme.js?v=20261213-sbw-2" data-sbw-theme-site="esports"></script>
+  <script src="../js/core/sbw-theme.js?v=20261217-r2" data-sbw-theme-site="esports"></script>
   <meta charset="UTF-8" />
 
   <meta
@@ -9,11 +9,11 @@
     content="width=device-width, initial-scale=1.0, viewport-fit=cover"
   />
 
-  <title>Criadores e equipe | SaberWolf Esports</title>
+  <title>Criadores da SBW | SaberWolf Esports</title>
 
   <meta
     name="description"
-    content="Conheça atletas, comunicadores e criadores da SaberWolf Esports."
+    content="Conheça criadores e comunicadores da SaberWolf Esports."
   />
 
   <meta name="theme-color" content="#050d14" />
@@ -42,12 +42,12 @@
 
   <meta
     property="og:title"
-    content="Criadores e equipe | SaberWolf Esports"
+    content="Criadores da SBW | SaberWolf Esports"
   />
 
   <meta
     property="og:description"
-    content="Conheça quem compete, comunica e cria conteúdo na SaberWolf Esports."
+    content="Conheça quem cria conteúdo e faz a comunicação da SaberWolf Esports."
   />
 
   <meta
@@ -135,9 +135,8 @@
   </noscript>
 
   <script defer src="../js/core/sbw-routes.js"></script>
-  <script defer src="../js/creators/creators-page.js?v=20261213-3"></script>
 
-  <script defer src="../js/core/sbw-site-compliance.js?v=20261125-web-1"></script>
+  <script defer src="../js/core/sbw-site-compliance.js?v=20261217-r2"></script>
   <meta name="color-scheme" content="light dark" />
   <meta name="sbw-championship-origin" content="https://sbwchampionship.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -154,6 +153,7 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
 }
   </style>
   <link rel="stylesheet" href="../css/core/sbw-theme.css?v=20261213-sbw-4" />
+  <link rel="stylesheet" href="../css/core/sbw-refinamento.css?v=20261217-r2"><script defer src="../js/layout/sbw-refinamento.js?v=20261217-r2"></script>
 </head>
 
 <body
@@ -162,259 +162,25 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
 >
     <a class="sbw-site-skip-link" href="#sbwCreatorsPage">Pular para o conteúdo</a>
 
-  <header class="sbw-site-header" data-sbw-site-header>
-    <div class="sbw-site-header__inner">
-      <a class="sbw-site-brand" href="../index.html" aria-label="SaberWolf Esports — início">
-        <img src="../assets/images/sbw-esports-oficial-mobile.webp" width="33" height="40" alt="" />
-        <span>SaberWolf Esports</span>
-      </a>
-      <button
-        class="sbw-site-menu-toggle"
-        type="button"
-        aria-label="Abrir menu principal"
-        aria-controls="sbwSiteNavigation"
-        aria-expanded="false"
-        data-sbw-site-menu-toggle
-        hidden
-      ><span aria-hidden="true">☰</span></button>
-      <nav class="sbw-site-nav" id="sbwSiteNavigation" aria-label="Navegação principal" data-sbw-site-nav>
-        <a href="../index.html#equipe-sbw">Equipes</a>
-        <a href="../index.html#criadores-sbw" class="is-active" aria-current="location">Criadores</a>
-        <a href="../comunidades/comunidades.html">Comunidades</a>
-        <a href="../blog/noticias.html">Notícias e vídeos</a>
-        <a href="../pages/loja.html">SBW Concept</a>
-        <a href="../pages/parcerias.html">Parcerias</a>
-        <a class="sbw-site-nav__championship" href="https://sbwchampionship.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir SBW Championship em nova aba">
-          SBW Championship <span aria-hidden="true">↗</span>
-        </a>
-      </nav>
-    </div>
-  </header>
+  <header class="sbw-review-header" data-review-header><div class="sbw-review-bar">
+<a class="sbw-review-brand" href="../index.html" aria-label="SaberWolf Esports, início"><img src="../assets/refresh/escudo-sbw.webp" width="72" height="72" alt=""></a>
+<nav class="sbw-review-nav" id="sbwReviewNavigation" aria-label="Navegação principal"><div class="sbw-review-nav__group"><a href="../index.html">Início</a><a href="../atletas/atletas-sbw.html">Equipes</a><a href="../creators/creators.html" aria-current="page">Criadores</a><a href="../comunidades/comunidades.html">Comunidades</a></div><div class="sbw-review-nav__group"><a href="../blog/noticias.html">Notícias</a><a href="../pages/loja.html">Loja</a><a href="../pages/parcerias.html">Parcerias</a><a href="https://sbwchampionship.com/" target="_blank" rel="noopener noreferrer">Championship ↗</a></div></nav>
+<div class="sbw-review-tools"><button class="sbw-review-icon sbw-review-menu" type="button" data-menu aria-label="Abrir menu" aria-controls="sbwReviewNavigation" aria-expanded="false">☰</button><button class="sbw-review-icon" data-search type="button" aria-label="Pesquisar no site"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div></div></header>
+<dialog class="sbw-review-search" id="sbwReviewSearch" aria-labelledby="sbwReviewSearchTitle"><header><h2 id="sbwReviewSearchTitle">Pesquisar</h2><form method="dialog"><button class="sbw-review-icon" aria-label="Fechar pesquisa">×</button></form></header><input type="search" placeholder="Ex.: Equipes, EliTz, Criadores" aria-label="Buscar páginas, jogos e pessoas"><ul></ul><p hidden role="status">Nenhum resultado.</p></dialog>
 
-<main class="sbw-creators-page" id="sbwCreatorsPage" tabindex="-1">
-    <section
-      class="sbw-creators-hero sbw-creators-hero--featured"
-      aria-labelledby="creatorsTitle"
-    >
-      <div class="sbw-creators-hero__content">
-        <span class="sbw-creators-kicker">SaberWolf Esports</span>
+<main class="sbw-review-content sbw-review-creators" id="sbwCreatorsPage" tabindex="-1">
+ <p class="sbw-review-eyebrow">SaberWolf Esports</p>
+ <h1>Criadores da -SBW-</h1>
+ <p>Conheça quem cria conteúdo e faz parte da SaberWolf Esports.</p>
+ <div class="sbw-review-creators-grid" aria-label="Criadores da SaberWolf Esports"><a class="sbw-review-athlete sbw-review-creator sbw-review-creator--dl" href="./creator-dlucca.html"><span class="sbw-review-athlete__photo"><img src="../assets/images/dlucca-sbw.webp" alt="" decoding="async"></span><span class="sbw-review-athlete__info"><strong>-SBW- | D’Lucca</strong><small>Criador de conteúdo</small><span class="sbw-review-creator__description">Fundador da -SBW- e responsável por iniciativas de conteúdo e comunidade da SaberWolf Esports.</span></span></a>
+<a class="sbw-review-athlete sbw-review-creator sbw-review-creator--tiger" href="./creator-tiger-furious.html"><span class="sbw-review-athlete__photo"><img src="../assets/home/tigerfurious.webp" alt="" decoding="async"></span><span class="sbw-review-athlete__info"><strong>TigerFurious</strong><small>Criadora de conteúdo · Dota 2 e Just Chatting</small><span class="sbw-review-creator__description">Também é vice-presidente da Fighting Girls Community.</span></span></a>
+<a class="sbw-review-athlete sbw-review-creator sbw-review-creator--kary" href="./creator-kari-akane.html"><span class="sbw-review-athlete__photo"><img src="../assets/images/kary-akane-retrato.jpg" alt="" decoding="async"></span><span class="sbw-review-athlete__info"><strong>Kary Akane</strong><small>Criadora de conteúdo e comunicadora da -SBW-</small><span class="sbw-review-creator__description">Fundadora e presidente da Fighting Girls Community.</span></span></a>
+<a class="sbw-review-athlete sbw-review-creator sbw-review-creator--elitz" href="./creator-elitz.html"><span class="sbw-review-athlete__photo"><img src="../assets/home/elitz-sbw-recorte.webp" alt="" decoding="async"></span><span class="sbw-review-athlete__info"><strong>EliTz</strong><small>Criador de conteúdo · Street Fighter 6</small><span class="sbw-review-creator__description">Também representa a SaberWolf Esports como atleta profissional.</span></span></a></div>
+</main>
 
-        <h1 id="creatorsTitle">Criadores e equipe</h1>
-
-        <p>
-          Conheça quem compete, comunica e cria conteúdo na SaberWolf Esports.
-        </p>
-      </div>
-
-      <article
-        class="sbw-featured-creator sbw-featured-creator--hero"
-        id="sbwFeaturedCreator"
-        data-featured-creator
-        aria-label="Perfil em destaque"
-      >
-        <div class="sbw-featured-creator__media">
-          <img
-            data-featured-avatar
-            src="../assets/images/dlucca-sbw.png"
-            alt="D’Lucca, fundador e criador da SaberWolf Esports"
-            width="170"
-            height="170"
-          />
-        </div>
-
-        <div class="sbw-featured-creator__body">
-          <span data-featured-role>Fundador e criador</span>
-
-          <h2 id="sbwFeaturedCreatorName" data-featured-name>
-            -SBW- | D’Lucca
-          </h2>
-
-          <p data-featured-description>
-            Fundador da -SBW-, criador e responsável por iniciativas de
-            conteúdo e comunidade da SaberWolf Esports.
-          </p>
-
-          <div class="sbw-featured-creator__meta" data-featured-tags>
-            <span>Fundador</span>
-            <span>Conteúdo</span>
-            <span>Comunidade</span>
-          </div>
-
-          <div class="sbw-featured-creator__actions">
-            <a
-              class="sbw-creators-button sbw-creators-button--primary"
-              data-featured-link
-              href="./creator-dlucca.html"
-              aria-describedby="sbwFeaturedCreatorName"
-            >
-              Ver perfil
-            </a>
-
-            <div
-              class="sbw-featured-creator__nav"
-              aria-label="Navegação dos criadores oficiais"
-            >
-              <button
-                type="button"
-                data-feature-prev
-                aria-label="Criador anterior"
-                aria-controls="sbwFeaturedCreator"
-              >
-                ‹
-              </button>
-
-              <button
-                type="button"
-                data-feature-next
-                aria-label="Próximo criador"
-                aria-controls="sbwFeaturedCreator"
-              >
-                ›
-              </button>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section
-      class="sbw-creators-official"
-      id="creators-oficiais"
-      aria-labelledby="officialCreatorsTitle"
-    >
-      <div class="sbw-creators-section-heading">
-        <span>Perfis da SBW</span>
-
-        <h2 id="officialCreatorsTitle">Criadores</h2>
-
-        <p>
-          Acompanhe as lives e os vídeos de D’Lucca e TigerFurious.
-        </p>
-      </div>
-
-      <div class="sbw-creators-grid" data-creators-grid>
-        <!-- O script substitui este conteúdo pela listagem completa. -->
-        <div class="sbw-creators-empty">
-          <p>Acesse os perfis dos criadores.</p>
-
-          <div class="sbw-creators-fallback-actions">
-            <a
-              class="sbw-creators-button"
-              href="./creator-dlucca.html"
-            >
-              Ver perfil de D’Lucca
-            </a>
-
-            <a class="sbw-creators-button" href="./creator-tiger-furious.html">Ver perfil de TigerFurious</a>
-          </div>
-
-          <noscript>
-            <p>
-              Ative o JavaScript para visualizar a lista completa
-              e alternar o perfil em destaque.
-            </p>
-          </noscript>
-        </div>
-      </div>
-    </section>
-
-    <section class="sbw-creators-official" aria-labelledby="teamProfilesTitle">
-      <div class="sbw-creators-section-heading">
-        <h2 id="teamProfilesTitle">Competição e comunicação</h2>
-      </div>
-      <div class="sbw-creators-grid" data-team-grid>
-        <a class="sbw-creators-button" href="./creator-elitz.html">Ver perfil de EliTz</a>
-        <a class="sbw-creators-button" href="./creator-kari-akane.html">Ver perfil de Kary Akane</a>
-      </div>
-    </section>
-
-    <section
-      class="sbw-creators-ecosystem"
-      aria-labelledby="creatorEcosystemTitle"
-    >
-      <div class="sbw-creators-section-heading">
-        <span>Ecossistema</span>
-
-        <h2 id="creatorEcosystemTitle">
-          O que os criadores fazem na SBW
-        </h2>
-      </div>
-
-      <div class="sbw-creators-pillars">
-        <article>
-          <span aria-hidden="true">01</span>
-
-          <h3>Comunidade</h3>
-
-          <p>
-            Criadores ajudam a aproximar jogadores, equipes e comunidades
-            das iniciativas da SaberWolf Esports.
-          </p>
-        </article>
-
-        <article>
-          <span aria-hidden="true">02</span>
-
-          <h3>Conteúdo</h3>
-
-          <p>
-            Lives, vídeos e publicações que compartilham experiências
-            e novidades da organização.
-          </p>
-        </article>
-
-        <article>
-          <span aria-hidden="true">03</span>
-
-          <h3>Curadoria</h3>
-
-          <p>
-            Os perfis reúnem as funções e os canais oficiais de cada integrante.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section
-      class="sbw-creators-cta"
-      aria-label="Chamada para creators"
-    >
-      <div>
-        <span>Criador ou comunidade?</span>
-
-        <h2>Quer se aproximar do ecossistema SaberWolf?</h2>
-
-        <p>
-          Conheça nossas comunidades e acompanhe as iniciativas
-          da organização.
-        </p>
-      </div>
-
-      <a
-        class="sbw-creators-button sbw-creators-button--primary"
-        href="../comunidades/comunidades.html"
-      >
-        Conhecer comunidades
-      </a>
-    </section>
-  </main>
-
-  <footer class="sbw-site-footer" data-sbw-site-footer>
-    <div class="sbw-site-footer__inner">
-      <p class="sbw-site-footer__copy">
-        © 2026 SaberWolf Esports. Todos os direitos reservados.
-      </p>
-
-      <nav
-        class="sbw-site-footer__legal"
-        aria-label="Links legais"
-      >
-        <a href="../links/index.html">Links oficiais</a>
-        <a href="../pages/termos.html">Termos</a>
-        <a href="../pages/privacidade.html">Privacidade</a>
-        <a href="../pages/cookies.html">Cookies</a>
-      </nav>
-    </div>
-  </footer>
+  <footer class="sbw-site-footer sbw-review-footer" data-sbw-site-footer>
+   <div class="sbw-site-footer__inner"><p class="sbw-site-footer__copy">© 2026 SaberWolf Esports. Todos os direitos reservados.</p>
+   <nav class="sbw-site-footer__legal" aria-label="Informações legais"><a href="../pages/cookies.html">Cookies</a><a href="../pages/privacidade.html">Privacidade</a><a href="../pages/termos.html">Termos</a></nav></div>
+ </footer>
 </body>
 </html>
