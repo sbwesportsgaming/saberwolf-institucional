@@ -155,13 +155,19 @@ html[data-sbw-theme="dark"] .sbw-creators-directory-body .sbw-featured-creator__
   <link rel="stylesheet" href="../css/core/sbw-theme.css?v=20261213-sbw-4" />
   <link rel="stylesheet" href="../css/core/sbw-refinamento.css?v=20261217-r2"><script defer src="../js/layout/sbw-refinamento.js?v=20261217-r2"></script>
   <style>
+    html.sbw-review .sbw-review-creator--dl .sbw-review-athlete__photo {
+      align-items: center;
+    }
     html.sbw-review .sbw-review-creator--dl .sbw-review-athlete__photo img {
+      /* Keep enough room for the existing 1.065× hover/focus zoom. */
+      width: 93.5%;
+      height: 93.5%;
       object-fit: contain;
       object-position: center;
+      transform-origin: center;
       clip-path: none;
       -webkit-mask-image: none;
       mask-image: none;
-      transform: none;
     }
   </style>
 </head>
